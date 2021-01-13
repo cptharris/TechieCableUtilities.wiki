@@ -43,7 +43,7 @@ OR
 
 \*\* TouchPad only works on some computers and requires a touchpad to be included in the computer. Please check if your computer has a touchpad before using
 
-\*\* TouchPad relies on an external script (data\\TouchpadToggle.exe) to work. You may have to allow this program through your security/antivirus program
+\*\* TouchPad relies on an external script (````data\\TouchpadToggle.exe````) to work. You may have to allow this program through your security/antivirus program
 
 
 #### Use the AlwaysOnTop Menu [\*\*] (AlwaysOnTop)
@@ -94,7 +94,7 @@ Not satisfied with the Special Characters added here? Read below to add your own
 
 
 #### Disable a feature [\*\*\*] (General)
- - Add the following to TCU.ini
+ - Add the following to ````TCU.ini````
 ````
 [disabled]
 ````
@@ -109,6 +109,19 @@ disable_loading=1
 \*\* Use disable_loading if you don't want to see the TCULauncher loading screen
 
 
+### Top Menu
+The top menu is the menu under the bold TechieCableUtilities item at the top of the toolbar menu. Access it by right-clicking TechieCableUtilities in your toolbar and hovering over "TechieCableUtilities".
+
+
+#### Visit TechieCable's website
+ - Click "website" under the TechieCableUtilities menu
+
+
+#### Backup your TechieCableUtilities settings
+ - Click "backup"
+ - TechieCableUtilities will create a backup in the ````%userprofile%\Desktop\TCUBackup```` folder
+
+
 #### Delete TechieCableUtilities [\*] (General)
 If you don't want TechieCableUtilities anymore, something is broken, or you want to uninstall to reinstall, you can remove TechieCableUtilites from your computer.
 To do this, you can either delete TechieCableUtilities' folder or use the built-in removal function
@@ -119,6 +132,7 @@ To do this, you can either delete TechieCableUtilities' folder or use the built-
   - In the window that opened, go up a folder and delete the folder called "TechieCableUtilities"
  - OPTION TWO
   - Right-click TechieCableUtilties in your toolbar and click "Remove TCU" (Under the TechieCableUtilites menu)
+  - TechieCableUtilities will ask you if you would like to backup your settings
   - A small window may briefly appear; this is the command deleting the folder
   - Done!
 
@@ -127,7 +141,7 @@ To do this, you can either delete TechieCableUtilities' folder or use the built-
 
 
 #### Use a custom icon for the options menu [\*\*\*] (General)
- - Replace data\settings_cog.ico with your own .ico file
+ - Replace ````data\settings_cog.ico```` with your own ````.ico```` file
  - Reload the program
 
 \*\* To revert to the original, simply delete ````data\settings_cog.ico```` and restart the program
@@ -144,7 +158,7 @@ To do this, you can either delete TechieCableUtilities' folder or use the built-
 
 #### Use custom hotkeys - Part 2 [\*\*\*\*] (General)
  - These instructions are more advanced: refer to Part 1 unless you have to use this method
- - Add the following to TCU.ini
+ - Add the following to ````TCU.ini````
 ````
 [hotkey]
 ````
@@ -158,12 +172,12 @@ TouchPad_key=_____
 
 
 #### Add Special Characters [\*\*\*\*\*] (SpecChars)
- - Create a file in the TCU directory called SpecChars.txt
+ - Create a file in the TCU directory called ````SpecChars.txt````
  - Add ````:*:,```` followed by the characters that are replaced
  - Then add ````::```` followed by the Unicode ID for the character you want to appear in {}
  
 For example, ````:*:`()::{U+00B0}```` replaces \`() with ````{U+00B0}````, which is °
- - Try placing ````:*:`()::{U+00B0}```` in your SpecChars.txt file to test it out!
+ - Try placing ````:*:`()::{U+00B0}```` in your ````SpecChars.txt```` file to test it out!
 
 HINT: Search for "Unicode " followed by the character you want on your internet browser.
 
