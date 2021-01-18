@@ -25,15 +25,15 @@ Note: The parentheses () note what the instructions apply to
 #### Pin/Unpin a program "on top" [\*\*] (AlwaysOnTop)
  - Pin a program
   - Select the program you want to put "on top"
-  - Press ````CTRL + ALT + SHIFT + Space````
+  - Press `CTRL + ALT + SHIFT + Space`
  - Unpin a program
   - Select a pinned program
-  - Press ````CTRL + ALT + SHIFT + SPACE````
+  - Press `CTRL + ALT + SHIFT + SPACE`
 
 
 #### To activate/deactivate the touchpad [\*] (TouchPad)
 
-- Press ````CTRL + F2````
+- Press `CTRL + F2`
 
 OR
 
@@ -43,11 +43,11 @@ OR
 
 \*\* TouchPad only works on some computers and requires a touchpad to be included in the computer. Please check if your computer has a touchpad before using
 
-\*\* TouchPad relies on an external script (````data\\TouchpadToggle.exe````) to work. You may have to allow this program through your security/antivirus program
+\*\* TouchPad relies on an external script (`data\\TouchpadToggle.exe`) to work. You may have to allow this program through your security/antivirus program
 
 
 #### Use the AlwaysOnTop Menu [\*\*] (AlwaysOnTop)
- - Press ````CTRL + ALT + SHIFT + UP````
+ - Press `CTRL + ALT + SHIFT + UP`
  - Select a program from the list
  - Do the same to unpin a program
  
@@ -94,19 +94,18 @@ Not satisfied with the Special Characters added here? Read below to add your own
 
 
 #### Disable a feature [\*\*\*] (General)
- - Add the following to ````TCU.ini````
-````
-[disabled]
-````
+ - Add the following to `TCU.ini`
+ 
+`[disabled]`
  - And then choose one or more of the following:
-````
-disable_AOT=1
-disable_TouchPad=1
-disable_loading=1
-````
+
+`disable_AOT=1`  
+`disable_TouchPad=1`  
+`disable_loading=1`
+
  - Remove any of the above to allow the feature again (or set =0 instead)
 
-\*\* Use disable_loading if you don't want to see the TCULauncher loading screen
+\*\* Use `disable_loading` if you don't want to see the TCULauncher loading screen
 
 
 ### Top Menu
@@ -119,7 +118,7 @@ The top menu is the menu under the bold TechieCableUtilities item at the top of 
 
 #### Backup your TechieCableUtilities settings
  - Click "backup"
- - TechieCableUtilities will create a backup in the ````%userprofile%\Desktop\TCUBackup```` folder
+ - TechieCableUtilities will create a backup in the `%userprofile%\Desktop\TCUBackup` folder
 
 
 #### Delete TechieCableUtilities [\*] (General)
@@ -141,14 +140,14 @@ To do this, you can either delete TechieCableUtilities' folder or use the built-
 
 
 #### Use a custom icon for the options menu [\*\*\*] (General)
- - Replace ````data\settings_cog.ico```` with your own ````.ico```` file
+ - Replace `data\settings_cog.ico` with your own `.ico` file
  - Reload the program
 
-\*\* To revert to the original, simply delete ````data\settings_cog.ico```` and restart the program
+\*\* To revert to the original, simply delete `data\settings_cog.ico` and restart the program
 
 
 #### Use custom hotkeys: Part 1 [\*\*] (General)
- - In v1.0.8, customizing hotkeys became so much easier!
+In v1.0.8, customizing hotkeys became so much easier!:
  - Right-click TechieCableUtilities and click "Hotkey Customizer"
  - In each box, type the hotkey you want to use
  - When you finish, click "Submit"
@@ -158,33 +157,32 @@ To do this, you can either delete TechieCableUtilities' folder or use the built-
 
 #### Use custom hotkeys - Part 2 [\*\*\*\*] (General)
  - These instructions are more advanced: refer to Part 1 unless you have to use this method
- - Add the following to ````TCU.ini````
-````
-[hotkey]
-````
+ - Add the following to `TCU.ini`
+
+`[hotkey]`
  - And then specify the keyboard shortcut after the following
-````
-AOT_key=_____
-AOTMenu_key=_____
-TouchPad_key=_____
-````
+
+`AOT_key=_____`  
+`AOTMenu_key=_____`  
+`TouchPad_key=_____`
+
  - Visit the [AutoHotkey docs website](https://autohotkey.com/docs/KeyList.htm) for instructions on writing hotkeys
 
 
 #### Add Special Characters [\*\*\*\*\*] (SpecChars)
- - Create a file in the TCU directory called ````SpecChars.txt````
- - Add ````:*:,```` followed by the characters that are replaced
- - Then add ````::```` followed by the Unicode ID for the character you want to appear in {}
+ - Create a file in the TCU directory called `SpecChars.txt`
+ - Add `:*:,` followed by the characters that are replaced
+ - Then add `::` followed by the Unicode ID for the character you want to appear in {}
  
-For example, ````:*:`()::{U+00B0}```` replaces \`() with ````{U+00B0}````, which is °
- - Try placing ````:*:`()::{U+00B0}```` in your ````SpecChars.txt```` file to test it out!
+For example, `:*:()::{U+00B0}` replaces \`() with `{U+00B0}`, which is °
+ - Try placing `:*:()::{U+00B0}` in your `SpecChars.txt` file to test it out!
 
 HINT: Search for "Unicode " followed by the character you want on your internet browser.
 
 
 #### Addons [\*\*\*\*\*] (General)
-__This is a very advanced feature. Make sure to read the resources found at the [AutoHotkey docs website](https://www.autohotkey.com/docs/AutoHotkey.htm)
- - TechieCableUtilities searches its data directory for a file called ````addon.txt```` and runs anything in that file
- - If you need to add a callable function, put it in a file called ````gosub.txt```` (in the data directory) and call it with "gosub" or a timer in the ````addon.txt```` file
+__This is a very advanced feature.__ Make sure to read the resources found at the [AutoHotkey docs website](https://www.autohotkey.com/docs/AutoHotkey.htm)
+ - TechieCableUtilities searches its data directory for a file called `addon.txt` and runs anything in that file
+ - If you need to add a callable function, put it in a file called `gosub.txt` (in the data directory) and call it with "gosub" or a timer in the `addon.txt` file
  - If you are feeling really adventurous, try adding code into this file (in AutoHotkey)!
  - TechieCableUtilities is written in AutoHotkey, which you can learn more about at [www.autohotkey.com](https://www.autohotkey.com)
