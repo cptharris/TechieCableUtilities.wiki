@@ -14,6 +14,11 @@ Note: stars \* in the brackets [] represent the level of difficulty, with five [
 Note: The parentheses () note what the instructions apply to
 
 
+#### View the TCUManual in-app [\*] (General)
+ - Find TechieCableUtilities in your taskbar
+ - Right-click TechieCableUtilities
+ - Click "Open TCUManual"
+
 #### Turn features on/off [\*] (General)
  - Find TechieCableUtilities in your taskbar
  - Right-click TechieCableUtilities
